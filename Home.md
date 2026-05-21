@@ -12,5 +12,5 @@ Welcome to the Documentation wiki!
 
 6. SAP MCP Servers, SAP AI Skills, and Claude Plugins : https://github.com/marianfoo/sap-ai-mcp-servers
 
-7. AI Agents
+7. [AI Agents](https://github.com/tortyann/AI-in-SAP-Development/wiki/AI-Agents)
 
