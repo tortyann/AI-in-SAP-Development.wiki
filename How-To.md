@@ -212,3 +212,7 @@ Official source code and documentation:
 
 ## A2. Find server URL for Visual Studio Code - Getting Started with ABAP FS
 In 'Getting Started with ABAP FS', one needs to 'Open Connection Manager'. Here, a server URL needs to be provided. How can that be found? 
+
+1. Run SMICM.
+2. Goto --> Services
+3. Replace "server" in 'https://server:44300' with the corresponding server you see.
