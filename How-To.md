@@ -1,3 +1,5 @@
+[I take no personal responsibility for any information shared here. Usage of information is under complete and solely under your own responsibility.]
+
 # How To
 
 ## Index
