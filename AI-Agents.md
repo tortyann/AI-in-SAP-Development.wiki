@@ -4,4 +4,6 @@ AI Agents in SAP
 
 2. [SAP Sample Codes](https://github.com/SAP-samples)
 
-3. [AI agents to SAP Joule via the A2A](https://github.com/SAP-samples/joule-a2a-agent-toolkit)
+2.1. [AI agents to SAP Joule via the A2A](https://github.com/SAP-samples/joule-a2a-agent-toolkit)
+
+3. [SAP AI Agent Hub](https://help.sap.com/docs/leanix/ea/ai-agent-hub)
