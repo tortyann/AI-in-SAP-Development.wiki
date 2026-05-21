@@ -9,7 +9,7 @@
 - 2.1. [AI agents to SAP Joule via the A2A](https://github.com/SAP-samples/joule-a2a-agent-toolkit)
 
 - 2.2. [Code Migration Assistant](https://github.com/alkamys/code-migration-assistant)
-* [Info](https://help.sap.com/docs/abap-ai/generative-ai-in-abap-cloud/custom-code-migration-ai-assistant?locale=en-US)
+-- [Info](https://help.sap.com/docs/abap-ai/generative-ai-in-abap-cloud/custom-code-migration-ai-assistant?locale=en-US)
 
 - 2.3. [Custom Code Migration AI Assistant](https://help.sap.com/docs/abap-ai/generative-ai-in-abap-cloud/custom-code-migration-ai-assistant)
 
