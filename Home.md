@@ -18,3 +18,5 @@ Welcome to the Documentation wiki!
 
 8. [VS Code Setup](https://github.com/tortyann/AI-in-SAP-Development/wiki/VS-Code-Set-up)
 
+9. [AI Agents in Practice](https://github.com/tortyann/AI-in-SAP-Development/wiki/AI-Agents-in-Practice)
+
