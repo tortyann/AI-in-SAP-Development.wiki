@@ -210,5 +210,5 @@ Official source code and documentation:
 [2]: https://www.vsixhub.com/vsix/5293/?utm_source=chatgpt.com "ABAP Remote Filesystem 1.7.20 VSIX (Latest Version) - VsixHub"
 [3]: https://www.reddit.com/r/abap/comments/1c7qfqe/adt_in_vs_code/?utm_source=chatgpt.com "ADT in VS Code"
 
-##2. Find server URL for Visual Studio Code - Getting Started with ABAP FS
+## 2. Find server URL for Visual Studio Code - Getting Started with ABAP FS
 In 'Getting Started with ABAP FS', one needs to 'Open Connection Manager'. Here, a server URL needs to be provided. How can that be found? 
