@@ -20,3 +20,5 @@ Welcome to the Documentation wiki!
 
 9. [AI Agents in Practice](https://github.com/tortyann/AI-in-SAP-Development/wiki/AI-Agents-in-Practice)
 
+10. [How To](https://github.com/tortyann/AI-in-SAP-Development/wiki/How-To)
+
