@@ -7,6 +7,8 @@ A1. Install the ABAP Remote Filesystem extension in Visual Studio Code
 
 A2. Find Server URL for Visual Studio Code
 
+A3. Use Claude to perform code review in Visual Studio Code
+
 
 
 ## A1. To install the ABAP Remote Filesystem extension in Visual Studio Code
@@ -219,3 +221,53 @@ In 'Getting Started with ABAP FS', one needs to 'Open Connection Manager'. Here,
 1. Run SMICM.
 2. Goto --> Services
 3. Replace "server" in 'https://server:44300' with the corresponding server you see.
+
+
+
+
+
+# A3. Use Claude to perform code review in Visual Studio Code
+
+
+## Option 1: /code-review slash command (built-in skill)
+Select your ABAP code in the editor, then in the Claude Code chat:
+
+
+/code-review
+Or with effort levels:
+
+
+/code-review high
+Levels: low, medium (default), high, max, ultra (deep multi-agent, cloud-billed).
+
+Add --fix to auto-apply suggestions, or --comment to post as inline PR comments.
+
+
+## Option 2: Direct chat with selection
+
+Select the ABAP code you want reviewed in your editor
+Ask Claude directly, e.g.:
+"Review this ABAP for performance issues"
+"Check this SELECT statement for missing index hints"
+"Is this BAPI call handling errors correctly?"
+The selected code is automatically included as context.
+
+
+## Option 3: Open a file and ask
+With the file open, just ask:
+
+"Review <file> for common ABAP anti-patterns"
+
+Claude can read the file and give targeted feedback.
+
+Tips for ABAP-specific reviews
+Be explicit about what you want checked, since ABAP has specific concerns:
+
+"Check for SELECT * usage and missing WHERE clauses"
+"Look for missing COMMIT WORK / ROLLBACK WORK patterns"
+"Review this for CDS view best practices"
+"Check for hardcoded client or language keys"
+"Does this follow the clean ABAP style guide?"
+
+Limitation
+Claude Code doesn't run or compile ABAP — it reviews statically. For runtime behavior, you still need an SAP system. But for logic, style, and pattern review it works well.
