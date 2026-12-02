@@ -16,7 +16,7 @@ A4. Enable Eclipse ADT MCP Server
 ## A1. To install the ABAP Remote Filesystem extension in Visual Studio Code
 To install the ABAP Remote Filesystem extension in Visual Studio Code, follow these steps.
 
-## 1. Install the extension from VS Code Marketplace
+### 1. Install the extension from VS Code Marketplace
 
 Open VS Code and:
 
@@ -39,7 +39,7 @@ The extension allows direct ABAP development against SAP systems from VS Code us
 
 ---
 
-## 2. Alternative: Install via command line
+### 2. Alternative: Install via command line
 
 If you prefer terminal installation:
 
