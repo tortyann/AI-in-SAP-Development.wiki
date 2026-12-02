@@ -280,4 +280,18 @@ Claude Code doesn't run or compile ABAP — it reviews statically. For runtime b
 2. Windows -> Preferences -> ABAP Development -> MCP Server
 3. Here, check 'Enable ADT MCP Server' and 'Apply'
 
+4. GitHub Copilot --> MCP 
+  "servers": {
+     "abap-mcp": {
+      "url": "http://localhost:2234/mcp",
+       "requestInit": {
+         "headers": {
+           "Authorization": "Bearer <TOKEN>"
+         }
+       }
+      }
+
+5. When clicking on 'Apply', a pop-up appears.
+6. 
+
 Reference: https://help.sap.com/docs/abap-ai/generative-ai-in-abap-cloud/enabling-adt-mcp-server-6f6e72852b9746ffbe083d5a818fbbec
