@@ -292,6 +292,6 @@ Claude Code doesn't run or compile ABAP — it reviews statically. For runtime b
       }
 
 5. When clicking on 'Apply', a pop-up appears.
-6. 
+6. If a pop-up appears, check the reason. If no pop-up appears, then everything is good. Clicl 'Apply & Close'.
 
 Reference: https://help.sap.com/docs/abap-ai/generative-ai-in-abap-cloud/enabling-adt-mcp-server-6f6e72852b9746ffbe083d5a818fbbec
