@@ -57,7 +57,7 @@ VSIX installation is supported directly in VS Code. ([[vsixhub.com](https://www.
 
 ---
 
-## 3. Prerequisites in SAP System
+### 3. Prerequisites in SAP System
 
 Your SAP backend must support:
 
@@ -85,7 +85,7 @@ You also need:
 
 ---
 
-## 4. Connect to SAP System
+### 4. Connect to SAP System
 
 After installation:
 
@@ -117,17 +117,17 @@ Client: 100
 
 ---
 
-## 5. Trust Certificates (Important)
+### 5. Trust Certificates (Important)
 
 Many SAP systems use corporate/self-signed certificates.
 
 If connection fails with SSL errors:
 
-### Option A — Import certificate into OS trust store
+#### Option A — Import certificate into OS trust store
 
 Recommended for enterprise environments.
 
-### Option B — Temporarily disable strict SSL
+#### Option B — Temporarily disable strict SSL
 
 In VS Code settings:
 
@@ -145,9 +145,9 @@ Only use this temporarily in development environments.
 
 ---
 
-## 6. Common Issues
+### 6. Common Issues
 
-### “Could not connect to ADT”
+#### “Could not connect to ADT”
 
 Check:
 
@@ -158,7 +158,7 @@ Check:
 
 ---
 
-### “403 Forbidden”
+#### “403 Forbidden”
 
 Usually authorization issue.
 
@@ -170,7 +170,7 @@ Required:
 
 ---
 
-### “Cannot load object”
+#### “Cannot load object”
 
 Often caused by:
 
@@ -180,7 +180,7 @@ Often caused by:
 
 ---
 
-## 7. Recommended Companion Extensions
+### 7. Recommended Companion Extensions
 
 Useful alongside ABAP FS:
 
@@ -193,7 +193,7 @@ ABAP FS also increasingly integrates with AI tooling and MCP workflows. ([[Visua
 
 ---
 
-## 8. Important Architectural Note
+### 8. Important Architectural Note
 
 ABAP Remote Filesystem is **not** a full replacement for ABAP Development Tools yet.
 
@@ -207,7 +207,7 @@ Community discussions consistently mention this tradeoff. ([[Reddit](https://www
 
 ---
 
-## 9. GitHub Repository
+### 9. GitHub Repository
 
 Official source code and documentation:
 
@@ -228,10 +228,10 @@ In 'Getting Started with ABAP FS', one needs to 'Open Connection Manager'. Here,
 
 
 
-# A3. Use Claude to perform code review in Visual Studio Code
+## A3. Use Claude to perform code review in Visual Studio Code
 
 
-## Option 1: /code-review slash command (built-in skill)
+### Option 1: /code-review slash command (built-in skill)
 Select your ABAP code in the editor, then in the Claude Code chat:
 
 
@@ -245,7 +245,7 @@ Levels: low, medium (default), high, max, ultra (deep multi-agent, cloud-billed)
 Add --fix to auto-apply suggestions, or --comment to post as inline PR comments.
 
 
-## Option 2: Direct chat with selection
+### Option 2: Direct chat with selection
 
 Select the ABAP code you want reviewed in your editor
 Ask Claude directly, e.g.:
@@ -255,7 +255,7 @@ Ask Claude directly, e.g.:
 The selected code is automatically included as context.
 
 
-## Option 3: Open a file and ask
+### Option 3: Open a file and ask
 With the file open, just ask:
 
 "Review <file> for common ABAP anti-patterns"
