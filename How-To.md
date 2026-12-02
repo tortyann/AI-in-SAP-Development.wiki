@@ -9,6 +9,8 @@ A2. Find Server URL for Visual Studio Code
 
 A3. Use Claude to perform code review in Visual Studio Code
 
+A4. Enable Eclipse ADT MCP Server
+
 
 
 ## A1. To install the ABAP Remote Filesystem extension in Visual Studio Code
@@ -271,3 +273,11 @@ Be explicit about what you want checked, since ABAP has specific concerns:
 
 Limitation
 Claude Code doesn't run or compile ABAP — it reviews statically. For runtime behavior, you still need an SAP system. But for logic, style, and pattern review it works well.
+
+
+## A4. Enable Eclipse ADT MCP Server
+1. Installed ADT for Eclipse
+2. Windows -> Preferences -> ABAP Development -> MCP Server
+3. Here, check 'Enable ADT MCP Server' and 'Apply'
+
+Reference: https://help.sap.com/docs/abap-ai/generative-ai-in-abap-cloud/enabling-adt-mcp-server-6f6e72852b9746ffbe083d5a818fbbec
